@@ -1,27 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Dashboard</title>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
 
-  <!-- UI Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+  <!-- 🌌 Stars -->
+  <canvas id="stars"></canvas>
+
+  <!-- 🧊 Dashboard -->
   <div class="glass container">
 
+    <!-- ⏰ Clock -->
     <h1 id="time">00:00</h1>
-    <p class="subtitle">Welcome back 😏</p>
 
+    <!-- 🔍 Search -->
+    <form class="search-bar" action="https://www.google.com/search" method="GET">
+      <input type="text" name="q" placeholder="Search anything..." autocomplete="off">
+    </form>
+
+    <!-- 🔗 Links -->
     <div class="links">
       <a href="https://www.youtube.com" target="_blank">YouTube</a>
       <a href="https://www.roblox.com" target="_blank">Roblox</a>
-      <a href="https://www.google.com" target="_blank">Google</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
     </div>
 
   </div>
